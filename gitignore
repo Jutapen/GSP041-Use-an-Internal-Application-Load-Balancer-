@@ -1,0 +1,39 @@
+# Kredensial dan rahasia: JANGAN PERNAH di-commit
+*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.csr
+*.p8
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+google_compute_engine
+google_compute_engine.pub
+.env
+.env.*
+*.env
+credentials*
+secrets*
+.boto
+.netrc
+
+# Konfigurasi gcloud / cloud
+.config/
+.gcloud/
+application_default_credentials.json
+
+# Virtual environment dan cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# File sampah editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*.log
